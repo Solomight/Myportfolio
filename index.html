@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adedigba Solomon Adesola | Portfolio</title>
+<meta name="description" content="Brand Designer, Graphic Designer, Motion Designer, Computer Technician, Academic Researcher and Virtual Assistant in Lagos, Nigeria. Illuminating ideas, crafting excellence, and empowering your future through design and technology.">
+<link rel="icon" href="images/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif;scroll-behavior:smooth}
+:root{--dark:#1C1410;--dark2:#2A1E16;--accent:#FFB25E;--accent-dark:#E07B1F;--muted:#6B5D52;--light:#FFF7ED;--line:#F3E2D3}
+body{color:var(--dark);background:#fff;line-height:1.6}a{text-decoration:none;color:inherit}img{max-width:100%}
+.btn{display:inline-block;background:var(--accent);color:#1C1410;padding:13px 26px;border-radius:30px;font-weight:700;margin:6px 6px 6px 0;border:none;cursor:pointer}
+.btn:hover{background:#FFC07A}
+.btn.dark{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+section{padding:80px 6%;scroll-margin-top:60px}h2{font-size:34px;margin-bottom:12px}h2 span,.logo span,.hero h1 span{color:var(--accent-dark)}
+.hero h1 span,#typing{color:var(--accent)}
+h3.group{font-size:24px;margin:38px 0 16px;padding-bottom:8px;border-bottom:3px solid var(--accent);display:inline-block}
+.sub{color:var(--muted);max-width:720px;margin-bottom:35px}
+nav{position:sticky;top:0;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 6%;box-shadow:0 2px 15px rgba(28,20,16,.08);z-index:99}
+.logo{display:flex;gap:10px;align-items:center;font-weight:800;font-size:22px}.logo img{height:38px}
+nav ul{display:flex;gap:22px;list-style:none;align-items:center}
+.hero{position:relative;overflow:hidden;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;background:var(--dark);color:#fff}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,20,16,.96) 0%,rgba(28,20,16,.84) 55%,rgba(28,20,16,.45) 100%),url("images/hero-bg.jpg") center right/cover no-repeat}
+.hero>*{position:relative;z-index:1}
+.hero h1{font-size:46px;line-height:1.15}#typing{font-weight:700;font-size:22px;min-height:34px}
+.hero p{color:#E8D9CB}.hero p.tagline{color:#fff;font-size:19px;font-weight:600;margin:14px 0}
+.hero>img{width:100%;max-width:440px;justify-self:center;border-radius:24px;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.pills{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:20px}.pills span{border:1px solid rgba(255,178,94,.4);background:rgba(255,178,94,.08);padding:7px 14px;border-radius:25px;font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;background:#fff;padding:35px 6%;border-bottom:1px solid var(--line)}.stats b{font-size:32px;color:var(--accent-dark);display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center}
+.about-grid img{width:100%;max-width:380px;border-radius:24px;box-shadow:0 15px 35px rgba(28,20,16,.15)}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 8px 25px rgba(28,20,16,.05)}.card:hover{border-color:var(--accent)}
+.card img,.card video{width:100%;height:300px;object-fit:contain;background:var(--dark);border-radius:12px;margin-bottom:14px}
+.card p{color:var(--muted)}
+.tag{color:var(--accent-dark);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:2px}
+.hero .tag{color:var(--accent)}
+.alt{background:var(--light)}
+.dark-sec{background:var(--dark);color:#fff}.dark-sec .card{background:var(--dark2);border-color:#3D2C1E;color:#fff}.dark-sec .card p{color:#E8D9CB}
+.bar{height:9px;background:var(--line);border-radius:20px;margin:8px 0 18px}.bar i{display:block;height:100%;background:var(--accent);border-radius:20px}
+.filters button{padding:9px 18px;border-radius:25px;border:1px solid var(--line);background:#fff;color:var(--dark);cursor:pointer;margin:0 5px 10px 0}.filters button.active{background:var(--accent);color:#1C1410;border-color:var(--accent);font-weight:700}
+.timeline{border-left:3px solid var(--accent);padding-left:24px}.timeline div{margin-bottom:26px}
+input,select,textarea{width:100%;padding:14px;margin-bottom:14px;border:1px solid var(--line);border-radius:12px;font-size:16px}
+footer{background:var(--dark);color:#fff;text-align:center;padding:45px 6% 100px}footer img{width:220px;margin-bottom:16px}
+.wa{position:fixed;right:20px;bottom:20px;background:#25D366;color:#fff;padding:14px 20px;border-radius:50px;font-weight:700;z-index:99}
+.menu{display:none;font-size:28px;background:none;border:none;cursor:pointer}
+@media(max-width:900px){nav ul{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:20px}nav ul.show{display:flex}.menu{display:block}.hero,.about-grid{grid-template-columns:1fr}.hero::before{background-position:72% center}.hero h1{font-size:34px}.stats{grid-template-columns:repeat(2,1fr);gap:20px}}
+@media print{nav,.hero,.stats,section:not(#cv),footer,.wa{display:none}#cv{padding:20px}}
+</style></head><body>
+<nav><a class="logo" href="#home"><img src="images/logo-mark.png" alt="">LIGHT<span>-TECH</span></a>
+<button class="menu" aria-label="Menu" onclick="document.querySelector('nav ul').classList.toggle('show')">☰</button>
+<ul onclick="this.classList.remove('show')"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills-sec">Skills</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#cv">CV</a></li><li><a href="#contact">Contact</a></li><li><a class="btn" href="https://wa.me/2348146523606">WhatsApp</a></li></ul></nav>
+
+<section class="hero" id="home"><div><p class="tag">Available for Work</p><h1>Hi, I'm <span>Adedigba Solomon Adesola</span></h1><div id="typing"></div>
+<p class="tagline">Illuminating ideas, crafting excellence, and empowering your future through design and technology.</p>
+<div class="pills"><span>Brand Design</span><span>Graphics Design</span><span>Motion Design</span><span>Computer Technician</span><span>Academic Researcher</span><span>Virtual Assistance</span></div>
+<p>Based in Lagos, Nigeria. I help businesses, students and organisations look professional, work efficiently, and present their ideas clearly.</p><br>
+<a class="btn" href="https://wa.me/2348146523606?text=Hello%20Solomon,%20I%20want%20to%20hire%20you">Hire Me on WhatsApp</a><a class="btn dark" href="#portfolio">View My Work</a></div>
+<img src="images/profile.jpg" alt="Adedigba Solomon Adesola"></section>
+
+<div class="stats"><div><b>50+</b>Projects Completed</div><div><b>30+</b>Happy Clients</div><div><b>6</b>Core Skills</div><div><b>5+</b>Years Experience</div></div>
+
+<section id="about"><h2>About <span>Me</span></h2><div class="about-grid">
+<img src="images/profile.jpg" alt="Adedigba Solomon Adesola">
+<div><p class="sub">I am a creative and technical professional with experience in brand and graphics design, motion design, computer maintenance and support, academic research, and virtual assistance.</p>
+<p class="sub">Founder of LIGHT-TECH Digital Hub and author of <strong><em>AI Evolution: From Fear to the Future</em></strong>. I am open to full-time, contract and freelance opportunities.</p>
+<p class="sub">Lagos, Nigeria | +234 814 652 3606 | lightechinform@gmail.com</p><a class="btn" href="#cv">View CV</a></div></div></section>
+
+<section id="skills-sec" class="alt"><h2>My <span>Skills</span></h2><p class="sub">Six focused skills, done professionally.</p><div class="grid" id="serviceGrid"></div><br>
+<div class="grid" id="skills"></div>
+<p><strong>Tools:</strong> Adobe Photoshop, Premiere Pro, Audition, Lightroom, CorelDRAW, CapCut, Canva, Microsoft Word, Excel and PowerPoint, SPSS, HTML/CSS</p></section>
+
+<section id="portfolio"><h2>My <span>Portfolio</span></h2><p class="sub">Branding work is grouped by brand. Tap any piece to see it in full.</p>
+<div class="filters"><button class="active" onclick="filterWork('all',this)">All Work</button><button onclick="filterWork('Branding',this)">Branding</button><button onclick="filterWork('Graphics',this)">Graphics</button><button onclick="filterWork('Motion',this)">Motion</button></div>
+<div id="workGrid"></div></section>
+
+<section id="cv" class="alt"><h2>CV / <span>Resume</span></h2><p class="sub"><strong>Adedigba Solomon Adesola</strong> | Brand & Graphics Designer, Computer Technician, Academic Researcher & Virtual Assistant | Lagos, Nigeria | +234 814 652 3606 | lightechinform@gmail.com</p>
+<div class="grid"><div><h3>Experience</h3><br><div class="timeline">
+<div><strong>Creative Lead & Executive Owner</strong><br>Light-Tech Digital Hub | 2024 – Present<ul style="padding-left:18px"><li>Delivered 50+ branding, graphics and motion design projects for 30+ clients.</li><li>Produced marketing visuals, logos and brand identities.</li><li>Provided computer support, research writing and virtual assistance.</li></ul></div>
+<div><strong>Subject Teacher (NYSC)</strong><br>Overcomer International School, Yenagoa, Bayelsa State | 2023<ul style="padding-left:18px"><li>Taught Mathematics, Computer Science and Technical Drawing.</li></ul></div>
+<div><strong>Computer Operator & IT Instructor</strong><br>Value Life Professional IT Training Institute | 2017 – 2022<ul style="padding-left:18px"><li>Maintained computer systems, taught IT skills, and handled data and research writing.</li></ul></div>
+</div></div>
+<div><h3>Education</h3><br><div class="timeline"><div><strong>HND, Electrical & Electronic Engineering</strong><br>The Polytechnic, Ibadan | 2019 – 2021</div><div><strong>ND, Electrical & Electronic Engineering</strong><br>The Polytechnic, Ibadan | 2015 – 2017</div></div>
+<h3>Certifications</h3><br><div class="timeline"><div><strong>Virtual Assistance Training Certificate</strong><br>Express Tech Academy</div><div><strong>Graphics & Creative Design (Professional Certificate)</strong><br>Express Tech Academy</div><div><strong>Graphics & Web Development (Master Class)</strong><br>Zionfount Tech</div></div>
+</div></div><br><button class="btn" onclick="window.print()">Print / Download CV</button></section>
+
+<section class="dark-sec"><h2>Why <span>Hire Me</span></h2><div class="grid">
+<div class="card"><h3>Quality Delivery</h3><p>Clean, professional work you will be proud to show.</p></div>
+<div class="card"><h3>Fast Turnaround</h3><p>I respect deadlines and communicate clearly.</p></div>
+<div class="card"><h3>Versatile</h3><p>Design, tech support, research and admin in one person.</p></div>
+<div class="card"><h3>Reliable Support</h3><p>Available Mon–Sat, 8am–8pm.</p></div></div></section>
+
+<section id="contact"><h2>Contact <span>Me</span></h2><p class="sub">Lagos, Nigeria | +234 814 652 3606 | lightechinform@gmail.com | Mon–Sat, 8am–8pm</p>
+<form onsubmit="sendWA(event)"><input id="name" placeholder="Your Name" required><input id="email" type="email" placeholder="Your Email">
+<select id="service"><option>Brand Design</option><option>Graphics Design</option><option>Motion Design</option><option>Computer Technician</option><option>Academic Research</option><option>Virtual Assistance</option><option>Job Opportunity</option></select>
+<textarea id="msg" placeholder="Your Message" required></textarea><button class="btn" type="submit">Send to WhatsApp</button></form></section>
+
+<footer><img src="images/logo-full.png" alt="LIGHT-TECH logo"><h3>LIGHT-TECH Digital Hub</h3><p>Illuminating ideas, crafting excellence, and empowering your future through design and technology.</p><p>© 2026 Adedigba Solomon Adesola. All rights reserved.</p></footer>
+<a class="wa" href="https://wa.me/2348146523606">WhatsApp Me</a>
+<script>
+const $=id=>document.getElementById(id);
+const roles=["Brand Designer","Graphics Designer","Motion Designer","Computer Technician","Academic Researcher","Virtual Assistant"];let r=0,c=0,del=false;
+setInterval(()=>{let t=roles[r];$('typing').textContent=t.slice(0,c);if(!del){c++;if(c>t.length){del=true;c=t.length}}else{c--;if(c<=0){del=false;r=(r+1)%roles.length}}},90);
+const services=[["Brand Design","Logos and complete brand identities that make businesses look trusted and professional."],["Graphics Design","Flyers, social media designs, book covers and marketing visuals."],["Motion Design","Animated videos and motion graphics for brands and promotions."],["Computer Technician","Computer maintenance, formatting, software installation and IT support."],["Academic Researcher","Research and project writing, data analysis, editing and proofreading."],["Virtual Assistance","Remote admin support, documents, data entry and online tasks."]];
+$('serviceGrid').innerHTML=services.map(([t,d])=>`<div class="card"><p class="tag">Skill</p><h3>${t}</h3><p>${d}</p><br><a href="https://wa.me/2348146523606?text=${encodeURIComponent('Hello, I need '+t)}"><strong>Enquire →</strong></a></div>`).join('');
+$('skills').innerHTML=[[["Brand Design",92],["Graphics Design",95],["Motion Design",88]],[["Computer Technician",93],["Academic Research",94],["Virtual Assistance",90]]].map(col=>`<div>${col.map(([n,p])=>`${n}<div class="bar"><i style="width:${p}%"></i></div>`).join('')}</div>`).join('');
+
+// ===== ADD NEW WORK HERE: ["Category","Group","Title","file-name"] =====
+const works=[
+["Branding","Mary B Food","Grand Opening","maryb-1"],
+["Branding","Mary B Food","Eat Well, Live Well","maryb-2"],
+["Branding","Mary B Food","Pure Goodness, Bite by Bite","maryb-3"],
+["Branding","Mary B Food","Label Design","maryb-4"],
+["Branding","Kingsman Fashion","Brand Colour","kingsman-1"],
+["Branding","Kingsman Fashion","Vision / Mission","kingsman-2"],
+["Branding","Kingsman Fashion","Logo","kingsman-3"],
+["Branding","Kingsman Fashion","Shopping Bag & Tags","kingsman-4"],
+["Branding","Kingsman Fashion","Brand Mockup","kingsman-5"],
+["Branding","Kingsman Fashion","Logo on Shirt","kingsman-6"],
+["Branding","LIGHT-TECH","Graphic Design Services","lighttech-1"],
+["Branding","LIGHT-TECH","Welcome to June","lighttech-2"],
+["Branding","LIGHT-TECH","Project Writing Experience","lighttech-3"],
+["Graphics","Other Works","Deola Fashion Logo","deola"],
+["Graphics","Other Works","Ayowealth Footwear","ayowealth"],
+["Graphics","Other Works","Children's Day Celebration","childrens-day"],
+["Graphics","Other Works","Unleashed Book Cover","unleashed"],
+["Motion","Motion Design","Motion Design Video","motion-video","video"]
+];
+function show(cat){
+  const list=works.filter(w=>cat=='all'||w[0]==cat);
+  const groups=[...new Set(list.map(w=>w[1]))];
+  $('workGrid').innerHTML=groups.map(g=>`<h3 class="group">${g}</h3><div class="grid">`+
+    list.filter(w=>w[1]==g).map(([k,grp,t,f,type])=>type=='video'
+      ?`<div class="card"><video src="images/${f}.mp4" controls muted loop playsinline preload="metadata"></video><p class="tag">${k}</p><h3>${t}</h3></div>`
+      :`<a class="card" href="images/${f}.jpg" target="_blank"><img src="images/${f}.jpg" alt="${t}" loading="lazy"><p class="tag">${k}</p><h3>${t}</h3></a>`).join('')
+    +`</div>`).join('')||'<p class="sub">Coming soon.</p>';
+}
+show('all');
+function filterWork(cat,btn){document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));btn.classList.add('active');show(cat)}
+function sendWA(e){e.preventDefault();window.open('https://wa.me/2348146523606?text='+encodeURIComponent(`Hello Solomon, I'm ${$('name').value}. I need ${$('service').value}. ${$('msg').value} (${$('email').value})`))}
+</script></body></html>
